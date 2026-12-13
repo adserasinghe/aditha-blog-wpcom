@@ -5,7 +5,7 @@ Plugin Name: WordPress.com Theme Updates
 Description: Update themes downloaded from WordPress.com seamlessly with the rest of your WordPress updates.
 Author: Automattic
 Version: 1.0
-Author URI: http://automattic.com/
+Author URI: http://www.aditha.lk
 License: GPL v2 or later
 Network: true
 
