@@ -21,12 +21,12 @@ declare( strict_types = 1 );
 <!-- /wp:group -->
 
 <!-- wp:image {"width":"80px","aspectRatio":"1","scale":"cover","sizeSlug":"large","linkDestination":"none","className":"is-style-rounded"} -->
-<figure class="wp-block-image size-large is-resized is-style-rounded"><img src="<?php echo esc_url( get_stylesheet_directory_uri() ); ?>/assets/images/pexels-andrea-piacquadio-3762804-1024x682.jpg" alt="" style="aspect-ratio:1;object-fit:cover;width:80px"/></figure>
+<figure class="wp-block-image size-large is-resized is-style-rounded"><img src="<?php echo esc_url( get_stylesheet_directory_uri() ); ?>\assets\images\SAVE_20260504_134130.png" alt="" style="aspect-ratio:1;object-fit:cover;width:80px"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group -->
 
 <!-- wp:paragraph -->
-<p><?php echo esc_html__( 'Welcome to Nook, my cozy corner of the internet dedicated to all things homemade and delightful. Here, I invite you to join me on a journey of creativity, craftsmanship, and all things handmade with a touch of love. Let\'s get crafty!', 'nook' ); ?></p>
+<p><?php echo esc_html__( 'Hello There! I'm Aditha Dinuja Serasinghe, and I'm thrilled to have you here.I'm a Front End Developer, Graphic Designer and Content Creator based in Weligama, Sri Lanka, passionate about seeking new things in Information Technology. From my Previous Experiences to my Achievements, my journey has been a thrilling ride, and I'm excited to share it with you. I believe in the power of my Beliefs or Values and strive for my Goals or Aspirations. Whether I'm Activities or Projects, Another Activity or Interest, or Yet Another Interest or Hobby, I put my heart and soul into everything I do. When I'm not busy with Activities or Projects, you can find my Interests or Hobbies Outside of Work. Nature enthusiast, bookworm, and film lover—that's me.', 'Aditha Dinuja Serasinghe' ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 

@@ -30,9 +30,9 @@ declare( strict_types = 1 );
 <!-- wp:paragraph {"align":"center","style":{"typography":{"fontSize":"0.8em"}}} -->
 <p class="has-text-align-center" style="font-size:0.8em"><?php
 	/* Translators: WordPress link. */
-	$wordpress_link = '<a href="' . esc_url( __( 'https://wordpress.org', 'nook' ) ) . '" rel="nofollow">WordPress</a>';
+	$wordpress_link = '<a href="' . esc_url( __( 'https://www.aditha.lk', 'Aditha Dinuja Serasinghe' ) ) . '" rel="nofollow">WordPress</a>';
 	echo sprintf(
-		esc_html__( 'Designed with %1$s', 'nook' ),
+		esc_html__( 'Designed & Developed by %1$s', 'Aditha Dinuja Serasinghe' ),
 		$wordpress_link
 	);?></p>
 <!-- /wp:paragraph -->
