@@ -94,6 +94,12 @@ class WPCom_Theme_Updater {
 		if ( ! $response_data || ! is_array( $response_data ) || ! isset( $response_data['updates'] ) )
 			return $update_data;
 
+		if ( ! isset( $update_data->response ) || ! is_array( $update_data->response ) )
+			$update_data->response = array();
+
+		if ( ! is_array( $response_data['updates'] ) )
+			return $update_data;
+
 		$update_data->response = array_merge( $update_data->response, $response_data['updates'] );
 		return $update_data;
 	}
